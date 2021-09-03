@@ -84,6 +84,8 @@
 
     freq_tokens.plot(10,cumulative=False)
 
+
+
 ## After eliminating stopwords in the wordlist
 
     #Eliminate stopwords using english dictionary that is available in nltk.corpus.stopwords library.
@@ -117,7 +119,7 @@
 
  ## Alternative visualization for frequency distribution
 
-#Retrieve top 10 high frequent words to generate x and y for the plot. Where x is the words and y is the frequency
+    #Retrieve top 10 high frequent words to generate x and y for the plot. Where x is the words and y is the frequency
 
     x, y = zip(*freq.most_common(10))
 

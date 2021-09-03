@@ -49,17 +49,17 @@
 ## Function that identifies words that have frequency count < 5 and creates a token list
 
 
-   def lessthan5(f):
+     def lessthan5(f):
 
-     fr_tokens=[]
+       fr_tokens=[]
 
-     for key,val in f.items():
+       for key,val in f.items():
 
-        if (val < 5):
+         if (val < 5):
 
             fr_tokens.append(key)
 
-    return fr_tokens
+     return fr_tokens
     
 
 ## Without eliminating stopwords from the wordlist

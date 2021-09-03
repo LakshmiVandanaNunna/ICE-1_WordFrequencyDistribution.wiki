@@ -1,7 +1,11 @@
 # ICE-1 - Word Frequency Distribution
 
 ## Import packages
-`Hello`
+
+`Hello
+ping
+cool`
+
    
     from bs4 import BeautifulSoup
 

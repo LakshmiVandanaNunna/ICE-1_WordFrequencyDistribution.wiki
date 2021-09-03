@@ -59,7 +59,7 @@
 
             fr_tokens.append(key)
 
-     return fr_tokens
+       return fr_tokens
     
 
 ## Without eliminating stopwords from the wordlist

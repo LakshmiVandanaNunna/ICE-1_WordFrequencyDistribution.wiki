@@ -44,8 +44,35 @@ for key,val in freq.items():
 ## Function that identifies words that have frequency count < 5 and creates a token list
 
 `def lessthan5(f):
+
     fr_tokens=[]
+
     for key,val in f.items():
+
         if (val < 5):
+
             fr_tokens.append(key)
+
     return fr_tokens`
+
+## Without eliminating stopwords from the wordlist
+
+\#Call "lessthan5" function to generate a list of words that have frequency count less than 5
+
+del_tokens=lessthan5(freq)
+
+f_tokens=tokens[:]
+
+\# eliminate the words that have frequency count less than 5
+
+for f in del_tokens:
+
+    f_tokens.remove(f)
+
+\#Generate frequency distribution object from the filtered token list
+
+\freq_tokens = nltk.FreqDist(f_tokens)
+
+\#Plot the frequency distribution for the top 10 words that have highest frequency
+
+\freq_tokens.plot(10,cumulative=False)

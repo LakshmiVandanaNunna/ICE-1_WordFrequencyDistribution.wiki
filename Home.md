@@ -84,7 +84,7 @@
 
     freq_tokens.plot(10,cumulative=False)
 
-[[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/WithoutStopWords.png|Frequency distribution without eliminating Stop Words]]
+[[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/WithStopWords.png|Frequency distribution without eliminating Stop Words]]
 
 ## After eliminating stopwords in the wordlist
 
@@ -117,6 +117,9 @@
     #Plot the frequency distribution of the top 10 high frequency words
     freq.plot(10,cumulative=False)
 
+
+[[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/WithoutStopWords.png|Frequency distribution after eliminating Stop Words]]
+
  ## Alternative visualization for frequency distribution
 
     #Retrieve top 10 high frequent words to generate x and y for the plot. Where x is the words and y is the frequency
@@ -140,3 +143,6 @@
     plt.title('Top 10 high frequenct words in the text', fontsize=60)
 
     plt.show()   
+
+
+[[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/Alternative_Visualization.png|Bar Plot for High frequent words]]

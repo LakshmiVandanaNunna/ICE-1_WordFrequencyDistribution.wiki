@@ -2,17 +2,17 @@
 
 ## Import packages
 
-`from bs4 import BeautifulSoup
+ `from bs4 import BeautifulSoup
 
-import urllib.request
+  import urllib.request
 
-import nltk
+  import nltk
 
-from nltk.corpus import stopwords
+  from nltk.corpus import stopwords
 
-from wordcloud import WordCloud
+  from wordcloud import WordCloud
 
-import matplotlib.pyplot as plt`
+  import matplotlib.pyplot as plt`
 
 ## Retrieve text, filter HTML content and split the text to generate tokens/list of words
 

@@ -3,12 +3,6 @@
 ## Import packages
 
 ```
-Hello
-ping
-cool
-```
-
-   
     from bs4 import BeautifulSoup
 
     import urllib.request
@@ -20,10 +14,11 @@ cool
     from wordcloud import WordCloud
 
     import matplotlib.pyplot as plt
+```
 
 ## Retrieve text, filter HTML content and split the text to generate tokens/list of words
 
-    
+```    
     response = urllib.request.urlopen('https://en.wikipedia.org/wiki/History_of_SpaceX')
 
     #Read the HTML content from the response object
@@ -41,20 +36,20 @@ cool
     #Split the text to form tokens/ list of words
 
     tokens = [t for t in text.split()]
-    
+```   
 
 ## Use FreqDist class from nltk package to generate the frequencies related to each word in the token list
 
-    
+```    
     freq = nltk.FreqDist(tokens)
 
     for key,val in freq.items():
       print (str(key) + ':' + str(val))
-    
+```    
 
 ## Function that identifies words that have frequency count < 5 and creates a token list
 
-
+```
      def lessthan5(f):
 
        fr_tokens=[]
@@ -66,10 +61,10 @@ cool
             fr_tokens.append(key)
 
        return fr_tokens
-    
+```    
 
 ## Without eliminating stopwords from the wordlist
-
+```
     #Call "lessthan5" function to generate a list of words that have frequency count less than 5
 
     del_tokens=lessthan5(freq)
@@ -89,11 +84,11 @@ cool
     #Plot the frequency distribution for the top 10 words that have highest frequency
 
     freq_tokens.plot(10,cumulative=False)
-
+```
 [[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/WithStopWords.png|Frequency distribution without eliminating Stop Words]]
 
 ## After eliminating stopwords in the wordlist
-
+```
     #Eliminate stopwords using english dictionary that is available in nltk.corpus.stopwords library.
     clean_tokens = tokens[:]
 
@@ -123,11 +118,11 @@ cool
     #Plot the frequency distribution of the top 10 high frequency words
     freq.plot(10,cumulative=False)
 
-
+```
 [[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/WithoutStopWords.png|Frequency distribution after eliminating Stop Words]]
 
  ## Alternative visualization for frequency distribution
-
+```
     #Retrieve top 10 high frequent words to generate x and y for the plot. Where x is the words and y is the frequency
 
     x, y = zip(*freq.most_common(10))
@@ -149,6 +144,6 @@ cool
     plt.title('Top 10 high frequenct words in the text', fontsize=60)
 
     plt.show()   
-
+```
 
 [[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/Alternative_Visualization.png|Bar Plot for High frequent words]]

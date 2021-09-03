@@ -24,8 +24,8 @@ html = response.read()
 \# Create a beautiful soup object by passing the html content object in the argument. 
 soup = BeautifulSoup(html,"html5lib")
 
-#Eliminate html syntactical tags and data.
+\#Eliminate html syntactical tags and data.
 text = soup.get_text(strip=True)
 
-#Split the text to form tokens/ list of words
+\#Split the text to form tokens/ list of words
 tokens = [t for t in text.split()]`

@@ -33,3 +33,19 @@ text = soup.get_text(strip=True)
 \#Split the text to form tokens/ list of words
 
 tokens = [t for t in text.split()]`
+
+## Use FreqDist class from nltk package to generate the frequencies related to each word in the token list
+
+`freq = nltk.FreqDist(tokens)
+
+for key,val in freq.items():
+    print (str(key) + ':' + str(val))`
+
+## Function that identifies words that have frequency count < 5 and creates a token list
+
+`def lessthan5(f):
+    fr_tokens=[]
+    for key,val in f.items():
+        if (val < 5):
+            fr_tokens.append(key)
+    return fr_tokens`

@@ -84,7 +84,7 @@
 
     freq_tokens.plot(10,cumulative=False)
 
-
+![WithStopWords](/WithStopWords)
 
 ## After eliminating stopwords in the wordlist
 

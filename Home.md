@@ -84,7 +84,7 @@
 
     freq_tokens.plot(10,cumulative=False)
 
-[[/WithStopWords.png|Frequency distribution without eliminating Stop Words]]
+[[https://github.com/LakshmiVandanaNunna/ICE-1_WordFrequencyDistribution/blob/main/WithoutStopWords.png|Frequency distribution without eliminating Stop Words]]
 
 ## After eliminating stopwords in the wordlist
 
